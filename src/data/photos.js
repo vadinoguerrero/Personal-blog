@@ -369,14 +369,6 @@ const photos = {
       description: '',
     },
     {
-      id: '33',
-      type: 'video',
-      src: '/photos/sifrina/33.mp4',
-      thumbnail: '/photos/sifrina/33.jpg',
-      date: '2024-12-01',
-      description: '',
-    },
-    {
       id: '34',
       type: 'video',
       src: '/photos/sifrina/34.mp4',
