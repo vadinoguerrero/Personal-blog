@@ -401,24 +401,6 @@ const photos = {
       description: '',
     },
   ],
-  nsfw: [
-    {
-      id: '1',
-      src: 'https://imglink.cc/cdn/70sHwohiRT.jpg',
-    },
-    {
-      id: '2',
-      src: 'https://imglink.cc/cdn/czOKTrgzqU.jpg',
-    },
-    {
-      id: '3',
-      src: 'https://imglink.cc/cdn/5p3BdSRQlE.jpg',
-    },
-    {
-      id: '4',
-      src: 'https://imglink.cc/cdn/rakZGtIdhr.jpeg',
-    },
-  ],
 };
 
 export default photos;

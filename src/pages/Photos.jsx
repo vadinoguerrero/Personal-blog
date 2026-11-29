@@ -37,17 +37,7 @@ export default function Photos({ type }) {
           <h1>Galería</h1>
           <p>Fotos que atesoro</p>
         </div>
-      ) : type === 'nsfw' ? (
-        <div className="banner">
-          <h1>Rincón privado 🔞</h1>
-          <p>Para que cuando me extrañes veas y te toques mamita</p>
-        </div>
-      ) : (
-        <div className="banner">
-          <h1>Nuestras fotos</h1>
-          <p>Algunas de los momentos tan lindos que tenemos juntos</p>
-        </div>
-      )}
+      ) : null}
       <LayoutGroup>
         <div className="photos-grid">
           {shuffledPhotos.map((photo) => {

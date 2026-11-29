@@ -38,7 +38,7 @@ export default function SifrinaLayout({ type = 'sifrina' }) {
   }
   // autenticación...
 
-  if (!authenticated) {
+  if (authenticated) {
     return (
       <div>
         <Header />
