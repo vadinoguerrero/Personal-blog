@@ -49,7 +49,7 @@ const Posts = ({ type }) => {
         ) : (
           <div className="banner">
             <h1>Textos que te he escrito</h1>
-            <p>Todas las cartas y cosas que te escribi</p>
+            <p>Cartas y cosas que te escribi</p>
           </div>
         )}
 
