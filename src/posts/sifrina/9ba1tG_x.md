@@ -28,10 +28,8 @@ Quiero alguien que me de más de una hora a las apuradas, y quiero alguien con q
 
 Yo no voy a estar más contigo mientras tengas marido, quizás en un futuro si estás soltera y si te volves una mejor persona podríamos tener posibilidad, porque sé lo increíble que puede llegar a ser todo entre nosotros dos, y sinceramente siempre me va a ilusionar.
 
-A pesar de todo no me arrepiento, porque fue muy hermoso y significó muchísimo, me voy a acordar de cada uno de nuestros momentos.
+Espero que puedamos ser amigos y compañeros de trabajo.
 
-Ojalá algún día nos podamos dar un abrazo bien fuerte, porque te voy a seguir amando y sé que vos a mí también.
-
-Voy a estar siempre para vos si pasa algo y me necesitas.
+A pesar de todo siempre voy a estar para vos si pasa algo y me necesitas.
 
 Vadiño
