@@ -195,6 +195,15 @@ a:visited {
   margin-bottom: 2rem;
 }
 
+.postview a {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.postview a:hover {
+  color: #1d4ed8;
+}
+
 .mail {
   margin-top: 10px;
   margin-right: 10px;
