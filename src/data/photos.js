@@ -392,6 +392,30 @@ const photos = {
       date: '2024-12-01',
       description: '',
     },
+    {
+      id: '37',
+      src: '/photos/sifrina/37.jpg',
+      date: '2024-12-01',
+      description: '',
+    },
+    {
+      id: '38',
+      src: '/photos/sifrina/38.jpg',
+      date: '2024-12-01',
+      description: '',
+    },
+    {
+      id: '39',
+      src: '/photos/sifrina/39.jpg',
+      date: '2024-12-01',
+      description: '',
+    },
+    {
+      id: '40',
+      src: '/photos/sifrina/40.jpg',
+      date: '2024-12-01',
+      description: '',
+    },
   ],
 };
 
