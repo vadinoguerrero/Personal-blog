@@ -23,12 +23,6 @@ export default function App() {
       <Route path="/songs" element={<Songs />} />
       <Route path="/projects" element={<Projects />} />
       <Route path="*" element={<NotFound />} />
-      <Route path="/sifrina" element={<SifrinaLayout />}>
-        <Route index element={<Sifrina />} />
-        <Route path="posts" element={<Posts type="sifrina" />} />
-        <Route path="posts/:id" element={<PostView type="sifrina" />} />
-        <Route path="photos" element={<Photos type="sifrina" />} />
-      </Route>
     </Routes>
   );
 }
